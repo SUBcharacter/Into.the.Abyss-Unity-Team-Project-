@@ -16,8 +16,10 @@
 
 ### 레퍼런스
 - I Wanna Be The Best Guy 2 - Gustav
+
 ![alt Text](/IWBTBG2.jpg)
 - I Wanna Be The Justice Guy - Gustav, Influcca
+
 ![alt Text](/IWBTJG2.png)
 
 ### 영상
