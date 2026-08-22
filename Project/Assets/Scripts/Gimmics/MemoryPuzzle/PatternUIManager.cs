@@ -18,15 +18,23 @@ public class PatternUIManager : MonoBehaviour, IResetable
     public void StartPuzzle(List<SymbolData> pattern)
     {
         Debug.Log("[PatternUIManager] StartPuzzle »£√‚µ , pattern.Count=" + pattern.Count);
+        StopAllCoroutines();
+        HideAllSymbols();
+
         StartCoroutine(ShowPatternUI(pattern));
     }
 
     public void Init()
     {
-        reset = true;
-        for (int x = 0; x < symbolImages.Length; x++)
+        StopAllCoroutines();
+        HideAllSymbols();
+    }
+
+    public void HideAllSymbols()
+    {
+        for (int i = 0; i < symbolImages.Length; i++)
         {
-            symbolImages[x].gameObject.SetActive(false);
+            symbolImages[i].gameObject.SetActive(false);
         }
     }
 
